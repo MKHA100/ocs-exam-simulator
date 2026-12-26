@@ -10,7 +10,7 @@ You set this up for the student. They should only need to tell you which paper t
 ## Rules
 
 - **Do not spoil the paper.** Never tell the student what is in a paper they have not sat: no topics, exhibits or answers.
-- **Do not publish CIMA's material.** The papers are CIMA's copyright and say "No reproduction without prior consent". The loader downloads a pack from CIMA to the student's computer for their own study. Keep `papers/`, `downloads/` and `attempts/` out of git; `.gitignore` already does this. Never commit, upload or share them.
+- **Do not publish CIMA's material.** The papers are CIMA's copyright and say "No reproduction without prior consent". The loader downloads a pack from CIMA to the student's computer for their own study. Keep `papers/`, `downloads/` and `attempts/` out of git; `.gitignore` already does this. Never commit, upload or share them, including in a fork.
 - **Ask before you install software.** The loader needs Python 3.9 or newer and one package, `pymupdf` (about 70 MB installed), which goes in this folder's `.venv`. If Python itself is missing, ask the student before you install it.
 
 ## Load a paper and start the exam
@@ -39,12 +39,16 @@ You set this up for the student. They should only need to tell you which paper t
 
    A pack covers two sittings and CIMA does not say which variant was used in which month. If the student gives no variant, run `list`, choose one that is not loaded yet, and say which you chose. Packs before `2026b` were written for the older syllabus. The format is the same, but some topics have changed.
 
-3. Load it. Each pack is a 2 to 27 MB download, made once.
+3. Load it. If the student names a paper, load that one first so they can start. If they want every paper, or name none, load them all: 56 variants, about 220 MB to download and 450 MB on disk. Tell them the size before you start. It takes a few minutes, and you can run it again if the connection drops.
+   ```
+   .venv/bin/python scripts/load_paper.py install all
+   ```
+   For one paper:
    ```
    .venv/bin/python scripts/load_paper.py list
    .venv/bin/python scripts/load_paper.py install 2026b 3
    ```
-   Use `all` instead of a number for every variant. If the student already has the PDF, add `--pdf FILE`. If the download fails, give the student the page address the script prints. They download the PDF and you use `--pdf`.
+   Leave out the number for every variant in that pack. If the student already has the PDF, add `--pdf FILE`. If the download fails, give the student the page address the script prints. They download the PDF and you use `--pdf`.
 
    For a ten-minute trial of the screens, run `scripts/load_paper.py demo`.
 

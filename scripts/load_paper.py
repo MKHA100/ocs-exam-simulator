@@ -2,6 +2,7 @@
 """Load official CIMA OCS papers into the simulator.
 
     load_paper.py list                       what can be loaded, what is loaded
+    load_paper.py install all                every variant of every pack (about 220 MB)
     load_paper.py install 2026b 3            May/Aug 2026 pack, variant 3
     load_paper.py install 2026b all          every variant in the pack
     load_paper.py install 2026b 3 --pdf X    use a copy of the pack you already have
@@ -15,7 +16,6 @@ import argparse, hashlib, json, os, shutil, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAPERS = os.path.join(ROOT, 'papers')
-DOWNLOADS = os.path.join(ROOT, 'downloads')
 
 
 def catalog():
@@ -67,11 +67,11 @@ def sha(path):
 
 
 def get_pdf(pack, given, force):
+    path = os.path.join(PAPERS, pack['id'], 'pack.pdf')
     if given:
         path = os.path.abspath(os.path.expanduser(given))
     else:
-        os.makedirs(DOWNLOADS, exist_ok=True)
-        path = os.path.join(DOWNLOADS, pack['id'] + '.pdf')
+        os.makedirs(os.path.dirname(path), exist_ok=True)
         if not os.path.exists(path):
             print(f"Downloading {pack['title']} from CIMA ({pack['bytes'] >> 20} MB)...")
             try:
@@ -97,9 +97,25 @@ def write_json(path, data):
 
 def install(a):
     packs = {p['id']: p for p in catalog()}
+    if a.pack == 'all':
+        if a.pdf:
+            sys.exit('--pdf works with one pack at a time.')
+        failed = []
+        for pack in packs.values():
+            try:
+                install_pack(pack, a)
+            except SystemExit as e:
+                print(e)
+                failed.append(pack['id'])
+        if failed:
+            sys.exit(f"\nNot loaded: {', '.join(failed)}. The other packs are ready.")
+        return
     if a.pack not in packs:
-        sys.exit(f"Unknown pack '{a.pack}'. Known: {', '.join(packs)}")
-    pack = packs[a.pack]
+        sys.exit(f"Unknown pack '{a.pack}'. Known: all, {', '.join(packs)}")
+    install_pack(packs[a.pack], a)
+
+
+def install_pack(pack, a):
     count = len(pack['variants'])
     if a.variant == 'all':
         numbers = range(1, count + 1)
@@ -119,7 +135,7 @@ def install(a):
             doc[page - 1].get_pixmap(dpi=130).save(os.path.join(pre, name))
         preseen.append(f"../{pack['id']}/preseen/{name}")
     pdf = os.path.join(shared, 'pack.pdf')
-    if not os.path.exists(pdf):
+    if os.path.abspath(doc.name) != pdf:
         shutil.copyfile(doc.name, pdf)
 
     for num in numbers:
@@ -226,7 +242,7 @@ if __name__ == '__main__':
     sub.add_parser('list').set_defaults(run=show)
     s = sub.add_parser('install')
     s.add_argument('pack')
-    s.add_argument('variant')
+    s.add_argument('variant', nargs='?', default='all')
     s.add_argument('--pdf')
     s.add_argument('--force', action='store_true')
     s.set_defaults(run=install)

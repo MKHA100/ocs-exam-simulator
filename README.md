@@ -11,11 +11,30 @@ You tell an AI agent (Claude Code, Codex, Cursor or similar) which paper you wan
 
    > Read SKILL.md and load the May 2026 variant 3 paper.
 
+   Or get every past variant at once (about 220 MB):
+
+   > Read SKILL.md and load all the papers.
+
 3. When you have finished, say:
 
    > Read SKILL.md and mark my latest attempt.
 
-There are 56 official variants to choose from: 2 pilot papers for the 2026 syllabus and 54 papers from May 2022 to August 2026.
+## Papers you can load
+
+| Exam sittings | Company | Variants |
+|---|---|---|
+| 2026 pilot papers | Personal Best, protein bars | 2 |
+| May and August 2026 | SoPa, restaurants | 6 |
+| November 2025 and February 2026 | SumTrix, skis | 6 |
+| May and August 2025 | Halfpenny, bread | 6 |
+| November 2024 and February 2025 | BackOffice, backpacks | 6 |
+| May and August 2024 | Kanann, saddles | 6 |
+| November 2023 and February 2024 | Personal Best, protein bars | 6 |
+| May and August 2023 | Tractor maker | 6 |
+| November 2022 and February 2023 | FireWorks | 6 |
+| May and August 2022 | Meals@Home, meal kits | 6 |
+
+That is 56 variants. Each comes with its pre-seen, CIMA's suggested answers, the marking guidance and the examiner's report. Papers before May 2026 were written for the older syllabus: the format is the same, but some topics have changed.
 
 <details>
 <summary>Without an agent</summary>
@@ -25,7 +44,7 @@ You need Python 3.9 or newer.
 ```
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python scripts/load_paper.py install 2026b 3
+.venv/bin/python scripts/load_paper.py install all
 python3 server.py --open 2026b-v3
 ```
 
