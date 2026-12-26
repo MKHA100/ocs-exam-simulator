@@ -1,0 +1,5073 @@
+[
+ {
+  "id": "2026b",
+  "title": "May & August 2026",
+  "company": "SoPa, restaurants",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_may_and_aug_26_post_exams_materials_84353d01b4.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-may-and-august-2026-post-exam-materials",
+  "sha256": "79629dff028a00d5b0b7b4939fe4c076f21f89b3bd9c1fc1788c18f0b52d7911",
+  "bytes": 27542263,
+  "pages": 368,
+  "preseen": [3, 35],
+  "examiner": [314, 368],
+  "variants": [
+   {
+    "answers": [137, 152],
+    "marking": [246, 258],
+    "tasks": [
+     {
+      "weights": [40, 32, 28],
+      "question": {
+       "page": 39,
+       "box": [12, 145, 994, 847]
+      },
+      "prompt": {
+       "page": 41,
+       "box": [12, 145, 444, 168]
+      },
+      "exhibits": [
+       {
+        "page": 40,
+        "tab": "Chart 1",
+        "box": [25, 36, 892, 828]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 42,
+       "box": [12, 145, 994, 957]
+      },
+      "prompt": {
+       "page": 44,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 43,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 350]
+       }
+      ]
+     },
+     {
+      "weights": [20, 32, 16, 32],
+      "question": {
+       "page": 45,
+       "box": [12, 145, 994, 1029]
+      },
+      "prompt": {
+       "page": 47,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 46,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 864]
+       }
+      ]
+     },
+     {
+      "weights": [76, 24],
+      "question": {
+       "page": 48,
+       "box": [12, 146, 994, 1142]
+      },
+      "prompt": {
+       "page": 51,
+       "box": [12, 145, 444, 168]
+      },
+      "exhibits": [
+       {
+        "page": 50,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 1013]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [153, 166],
+    "marking": [259, 272],
+    "tasks": [
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 55,
+       "box": [12, 145, 994, 965]
+      },
+      "prompt": {
+       "page": 57,
+       "box": [12, 145, 423, 168]
+      },
+      "exhibits": [
+       {
+        "page": 56,
+        "tab": "Graph 1",
+        "box": [25, 48, 890, 658]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 58,
+       "box": [12, 146, 994, 795]
+      },
+      "prompt": {
+       "page": 60,
+       "box": [12, 145, 423, 168]
+      },
+      "exhibits": [
+       {
+        "page": 59,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 496]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 61,
+       "box": [12, 134, 994, 724]
+      },
+      "prompt": {
+       "page": 64,
+       "box": [12, 145, 548, 168]
+      },
+      "exhibits": [
+       {
+        "page": 62,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 496]
+       },
+       {
+        "page": 63,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 559]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 65,
+       "box": [12, 146, 994, 925]
+      },
+      "prompt": {
+       "page": 67,
+       "box": [12, 145, 431, 168]
+      },
+      "exhibits": [
+       {
+        "page": 66,
+        "tab": "Schedules 1, 2, 3",
+        "box": [25, 36, 892, 870]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [167, 182],
+    "marking": [273, 285],
+    "tasks": [
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 71,
+       "box": [12, 146, 994, 963]
+      },
+      "prompt": {
+       "page": 74,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 476]
+       },
+       {
+        "page": 73,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 375]
+       }
+      ]
+     },
+     {
+      "weights": [24, 24, 36, 16],
+      "question": {
+       "page": 75,
+       "box": [12, 145, 994, 871]
+      },
+      "prompt": {
+       "page": 78,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 76,
+        "tab": "Chart 1 & Table 1",
+        "box": [27, 67, 889, 957]
+       },
+       {
+        "page": 77,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 467]
+       }
+      ]
+     },
+     {
+      "weights": [56, 44],
+      "question": {
+       "page": 79,
+       "box": [12, 146, 994, 725]
+      },
+      "prompt": {
+       "page": 82,
+       "box": [12, 145, 444, 168]
+      },
+      "exhibits": [
+       {
+        "page": 80,
+        "tab": "Table 1",
+        "box": [27, 67, 889, 725]
+       },
+       {
+        "page": 81,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 28, 32],
+      "question": {
+       "page": 83,
+       "box": [12, 145, 994, 1019]
+      },
+      "prompt": {
+       "page": 85,
+       "box": [12, 145, 452, 168]
+      },
+      "exhibits": [
+       {
+        "page": 84,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 475]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [183, 199],
+    "marking": [232, 245],
+    "tasks": [
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 89,
+       "box": [12, 146, 994, 1303]
+      },
+      "prompt": {
+       "page": 91,
+       "box": [12, 146, 612, 172]
+      },
+      "exhibits": [
+       {
+        "page": 90,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 722]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 92,
+       "box": [12, 146, 994, 1075]
+      },
+      "prompt": {
+       "page": 95,
+       "box": [12, 146, 517, 172]
+      },
+      "exhibits": [
+       {
+        "page": 93,
+        "tab": "Table 1",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 94,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 530]
+       }
+      ]
+     },
+     {
+      "weights": [60, 40],
+      "question": {
+       "page": 96,
+       "box": [12, 146, 994, 947]
+      },
+      "prompt": {
+       "page": 98,
+       "box": [12, 146, 527, 172]
+      },
+      "exhibits": [
+       {
+        "page": 97,
+        "tab": "Email 1",
+        "box": [25, 36, 892, 1122]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 20, 28],
+      "question": {
+       "page": 99,
+       "box": [12, 146, 994, 1437]
+      },
+      "prompt": {
+       "page": 101,
+       "box": [12, 146, 527, 172]
+      },
+      "exhibits": [
+       {
+        "page": 100,
+        "tab": "Table 1",
+        "box": [14, 48, 907, 643]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [200, 215],
+    "marking": [286, 299],
+    "tasks": [
+     {
+      "weights": [48, 24, 28],
+      "question": {
+       "page": 105,
+       "box": [12, 146, 994, 1400]
+      },
+      "prompt": {
+       "page": 108,
+       "box": [12, 146, 692, 172]
+      },
+      "exhibits": [
+       {
+        "page": 106,
+        "tab": "Table 1",
+        "box": [14, 67, 889, 640]
+       },
+       {
+        "page": 107,
+        "tab": "Table 3",
+        "box": [14, 80, 907, 640]
+       }
+      ]
+     },
+     {
+      "weights": [24, 24, 52],
+      "question": {
+       "page": 109,
+       "box": [12, 146, 994, 959]
+      },
+      "prompt": {
+       "page": 112,
+       "box": [12, 146, 575, 172]
+      },
+      "exhibits": [
+       {
+        "page": 110,
+        "tab": "Table 1",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 111,
+        "tab": "Table 2",
+        "box": [14, 80, 907, 640]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 113,
+       "box": [12, 146, 994, 1429]
+      },
+      "prompt": {
+       "page": 116,
+       "box": [12, 146, 517, 172]
+      },
+      "exhibits": [
+       {
+        "page": 114,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 831]
+       },
+       {
+        "page": 115,
+        "tab": "Table 1",
+        "box": [47, 152, 927, 725]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 117,
+       "box": [12, 146, 994, 1087]
+      },
+      "prompt": {
+       "page": 119,
+       "box": [12, 146, 539, 172]
+      },
+      "exhibits": [
+       {
+        "page": 118,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 576]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [216, 231],
+    "marking": [300, 313],
+    "tasks": [
+     {
+      "weights": [20, 20, 32, 28],
+      "question": {
+       "page": 123,
+       "box": [12, 146, 994, 1456]
+      },
+      "prompt": {
+       "page": 126,
+       "box": [12, 146, 611, 172]
+      },
+      "exhibits": [
+       {
+        "page": 124,
+        "tab": "Schedule 1",
+        "box": [22, 65, 1228, 1271]
+       },
+       {
+        "page": 125,
+        "tab": "Table 1",
+        "box": [22, 65, 1231, 491]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 127,
+       "box": [12, 146, 994, 996]
+      },
+      "prompt": {
+       "page": 129,
+       "box": [12, 146, 612, 172]
+      },
+      "exhibits": [
+       {
+        "page": 128,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 711]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 130,
+       "box": [12, 146, 994, 1197]
+      },
+      "prompt": {
+       "page": 132,
+       "box": [12, 146, 622, 172]
+      },
+      "exhibits": [
+       {
+        "page": 131,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 623]
+       }
+      ]
+     },
+     {
+      "weights": [40, 20, 40],
+      "question": {
+       "page": 133,
+       "box": [12, 146, 994, 1074]
+      },
+      "prompt": {
+       "page": 135,
+       "box": [12, 146, 788, 172]
+      },
+      "exhibits": [
+       {
+        "page": 134,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 826]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pilot",
+  "title": "2026 pilot papers",
+  "company": "Personal Best, protein bars",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_pilot_paper_pack_e843a6632a.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/CGMA-ocs-pilot-papers-from-may-2026",
+  "sha256": "ebe2780e646322525860ab7f8054f8703aad19603106377bd12711856a42f782",
+  "bytes": 2539972,
+  "pages": 144,
+  "preseen": [3, 33],
+  "examiner": [123, 144],
+  "variants": [
+   {
+    "answers": [64, 79],
+    "marking": [96, 108],
+    "tasks": [
+     {
+      "weights": [28, 24, 24, 24],
+      "question": {
+       "page": 35,
+       "box": [12, 97, 994, 778]
+      },
+      "prompt": {
+       "page": 37,
+       "box": [12, 97, 594, 120]
+      },
+      "exhibits": [
+       {
+        "page": 36,
+        "tab": "Schedule 1",
+        "box": [12, 97, 984, 910]
+       }
+      ]
+     },
+     {
+      "weights": [16, 20, 32, 32],
+      "question": {
+       "page": 38,
+       "box": [12, 97, 1002, 676]
+      },
+      "prompt": {
+       "page": 40,
+       "box": [12, 97, 602, 120]
+      },
+      "exhibits": [
+       {
+        "page": 39,
+        "tab": "Table 1",
+        "box": [12, 97, 434, 354]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 41,
+       "box": [12, 97, 994, 900]
+      },
+      "prompt": {
+       "page": 43,
+       "box": [12, 97, 538, 120]
+      },
+      "exhibits": [
+       {
+        "page": 42,
+        "tab": "Table 1",
+        "box": [12, 97, 852, 394]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 44,
+       "box": [12, 97, 994, 732]
+      },
+      "prompt": {
+       "page": 46,
+       "box": [12, 97, 594, 120]
+      },
+      "exhibits": [
+       {
+        "page": 45,
+        "tab": "Schedule 1",
+        "box": [12, 97, 629, 419]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [80, 95],
+    "marking": [109, 122],
+    "tasks": [
+     {
+      "weights": [24, 28, 48],
+      "question": {
+       "page": 48,
+       "box": [12, 97, 1002, 719]
+      },
+      "prompt": {
+       "page": 51,
+       "box": [12, 97, 493, 120]
+      },
+      "exhibits": [
+       {
+        "page": 49,
+        "tab": "Chart 1 & Table 1",
+        "box": [12, 97, 986, 816]
+       },
+       {
+        "page": 50,
+        "tab": "Table 2",
+        "box": [12, 97, 994, 413]
+       }
+      ]
+     },
+     {
+      "weights": [36, 40, 24],
+      "question": {
+       "page": 52,
+       "box": [12, 97, 1002, 614]
+      },
+      "prompt": {
+       "page": 55,
+       "box": [12, 97, 493, 120]
+      },
+      "exhibits": [
+       {
+        "page": 53,
+        "tab": "Table 1",
+        "box": [12, 97, 732, 415]
+       },
+       {
+        "page": 54,
+        "tab": "Table 2",
+        "box": [12, 97, 629, 390]
+       }
+      ]
+     },
+     {
+      "weights": [20, 24, 24, 32],
+      "question": {
+       "page": 56,
+       "box": [12, 97, 1002, 676]
+      },
+      "prompt": {
+       "page": 59,
+       "box": [12, 97, 493, 120]
+      },
+      "exhibits": [
+       {
+        "page": 57,
+        "tab": "Chart 1 & Table 1",
+        "box": [12, 97, 857, 881]
+       },
+       {
+        "page": 58,
+        "tab": "Table 2",
+        "box": [12, 97, 604, 293]
+       }
+      ]
+     },
+     {
+      "weights": [32, 20, 24, 24],
+      "question": {
+       "page": 60,
+       "box": [12, 97, 994, 760]
+      },
+      "prompt": {
+       "page": 62,
+       "box": [12, 97, 594, 120]
+      },
+      "exhibits": [
+       {
+        "page": 61,
+        "tab": "Table 1",
+        "box": [12, 97, 1001, 651]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026a",
+  "title": "Nov 2025 & Feb 2026",
+  "company": "SumTrix, skis",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_nov_25_feb_26_post_exam_materials_87e70ecf41.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-nov-25-feb-26-post-exam-materials",
+  "sha256": "cdc69c6fe85b98167aaeab074c8bc64c55eb22ddc62ddb274de90bbe6b2f353e",
+  "bytes": 16721188,
+  "pages": 278,
+  "preseen": [2, 34],
+  "examiner": [257, 278],
+  "variants": [
+   {
+    "answers": [136, 148],
+    "marking": [209, 216],
+    "tasks": [
+     {
+      "weights": [48, 36, 16],
+      "question": {
+       "page": 37,
+       "box": [11, 146, 995, 930]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 38,
+        "tab": "Schedule 1",
+        "box": [27, 80, 893, 400]
+       },
+       {
+        "page": 39,
+        "tab": "Schedule 2",
+        "box": [27, 80, 893, 621]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 41,
+       "box": [11, 145, 995, 1002]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 42,
+        "tab": "Schedule 1",
+        "box": [27, 80, 893, 441]
+       },
+       {
+        "page": 43,
+        "tab": "Schedule 2",
+        "box": [27, 80, 893, 432]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 45,
+       "box": [11, 144, 1003, 718]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 46,
+        "tab": "Schedule 1",
+        "box": [27, 80, 805, 440]
+       },
+       {
+        "page": 47,
+        "tab": "Schedule 2",
+        "box": [14, 66, 803, 659]
+       }
+      ]
+     },
+     {
+      "weights": [48, 16, 36],
+      "question": {
+       "page": 49,
+       "box": [11, 145, 995, 870]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 50,
+        "tab": "Schedule 1",
+        "box": [24, 36, 893, 790]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [149, 159],
+    "marking": [217, 225],
+    "tasks": [
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 55,
+       "box": [11, 145, 995, 1040]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 56,
+        "tab": "Tables 1, 2, 3",
+        "box": [24, 36, 893, 994]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 58,
+       "box": [11, 145, 1003, 700]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 59,
+        "tab": "Schedule 1",
+        "box": [24, 48, 896, 599]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 61,
+       "box": [11, 144, 995, 954]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 62,
+        "tab": "Schedule 1",
+        "box": [24, 48, 896, 610]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 64,
+       "box": [11, 145, 995, 797]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 65,
+        "tab": "Schedule 1",
+        "box": [14, 67, 890, 841]
+       },
+       {
+        "page": 66,
+        "tab": "Schedule 2",
+        "box": [27, 80, 893, 623]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [160, 171],
+    "marking": [226, 234],
+    "tasks": [
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 71,
+       "box": [11, 145, 995, 926]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Chart 1 & Table 1",
+        "box": [24, 36, 893, 764]
+       }
+      ]
+     },
+     {
+      "weights": [28, 40, 32],
+      "question": {
+       "page": 74,
+       "box": [11, 145, 995, 1062]
+      },
+      "prompt": {
+       "page": 76,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 75,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 879]
+       }
+      ]
+     },
+     {
+      "weights": [36, 16, 48],
+      "question": {
+       "page": 77,
+       "box": [12, 145, 994, 765]
+      },
+      "prompt": {
+       "page": 80,
+       "box": [12, 145, 553, 168]
+      },
+      "exhibits": [
+       {
+        "page": 78,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 488]
+       },
+       {
+        "page": 79,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 658]
+       }
+      ]
+     },
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 81,
+       "box": [12, 145, 994, 1135]
+      },
+      "prompt": {
+       "page": 83,
+       "box": [12, 145, 542, 168]
+      },
+      "exhibits": [
+       {
+        "page": 82,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 298]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [172, 183],
+    "marking": [235, 241],
+    "tasks": [
+     {
+      "weights": [32, 28, 40],
+      "question": {
+       "page": 87,
+       "box": [12, 145, 994, 961]
+      },
+      "prompt": {
+       "page": 90,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 88,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 89,
+        "tab": "Schedule 2",
+        "box": [27, 80, 892, 572]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 91,
+       "box": [12, 145, 994, 1021]
+      },
+      "prompt": {
+       "page": 93,
+       "box": [12, 145, 542, 168]
+      },
+      "exhibits": [
+       {
+        "page": 92,
+        "tab": "Schedule 1",
+        "box": [25, 48, 895, 629]
+       }
+      ]
+     },
+     {
+      "weights": [40, 60],
+      "question": {
+       "page": 94,
+       "box": [12, 145, 1002, 595]
+      },
+      "prompt": {
+       "page": 97,
+       "box": [12, 145, 542, 168]
+      },
+      "exhibits": [
+       {
+        "page": 95,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 641]
+       },
+       {
+        "page": 96,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 833]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 98,
+       "box": [12, 145, 994, 934]
+      },
+      "prompt": {
+       "page": 101,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 99,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 615]
+       },
+       {
+        "page": 100,
+        "tab": "Schedule 2",
+        "box": [27, 80, 892, 415]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [184, 195],
+    "marking": [242, 248],
+    "tasks": [
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 105,
+       "box": [12, 145, 994, 917]
+      },
+      "prompt": {
+       "page": 108,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 106,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 462]
+       },
+       {
+        "page": 107,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 475]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 24, 24],
+      "question": {
+       "page": 109,
+       "box": [12, 145, 994, 963]
+      },
+      "prompt": {
+       "page": 111,
+       "box": [12, 145, 542, 168]
+      },
+      "exhibits": [
+       {
+        "page": 110,
+        "tab": "Tables 1, 2, 3",
+        "box": [25, 48, 895, 625]
+       }
+      ]
+     },
+     {
+      "weights": [24, 28, 48],
+      "question": {
+       "page": 112,
+       "box": [12, 145, 994, 943]
+      },
+      "prompt": {
+       "page": 115,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 113,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 400]
+       },
+       {
+        "page": 114,
+        "tab": "Chart 1",
+        "box": [27, 67, 889, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 116,
+       "box": [12, 145, 994, 865]
+      },
+      "prompt": {
+       "page": 118,
+       "box": [12, 145, 670, 168]
+      },
+      "exhibits": [
+       {
+        "page": 117,
+        "tab": "Table 1",
+        "box": [25, 36, 892, 679]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [196, 208],
+    "marking": [249, 256],
+    "tasks": [
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 122,
+       "box": [12, 145, 994, 913]
+      },
+      "prompt": {
+       "page": 124,
+       "box": [12, 145, 487, 168]
+      },
+      "exhibits": [
+       {
+        "page": 123,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 928]
+       }
+      ]
+     },
+     {
+      "weights": [36, 24, 40],
+      "question": {
+       "page": 125,
+       "box": [12, 145, 994, 923]
+      },
+      "prompt": {
+       "page": 128,
+       "box": [12, 145, 542, 168]
+      },
+      "exhibits": [
+       {
+        "page": 126,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 450]
+       },
+       {
+        "page": 127,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 631]
+       }
+      ]
+     },
+     {
+      "weights": [32, 40, 28],
+      "question": {
+       "page": 129,
+       "box": [12, 145, 994, 822]
+      },
+      "prompt": {
+       "page": 130,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 131,
+       "box": [12, 145, 994, 925]
+      },
+      "prompt": {
+       "page": 134,
+       "box": [12, 145, 534, 168]
+      },
+      "exhibits": [
+       {
+        "page": 132,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 889, 413]
+       },
+       {
+        "page": 133,
+        "tab": "Table 3",
+        "box": [27, 80, 907, 658]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2025b",
+  "title": "May & August 2025",
+  "company": "Halfpenny, bread",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_may_nov_25_full_6f9e047ae9.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-may-and-august-2025-post-exam-materials",
+  "sha256": "1932d25d266642107da2cff90fb72f4bdfa50b46bb79f62e442a838a026f37c2",
+  "bytes": 23323931,
+  "pages": 278,
+  "preseen": [2, 29],
+  "examiner": [257, 278],
+  "variants": [
+   {
+    "answers": [133, 144],
+    "marking": [205, 214],
+    "tasks": [
+     {
+      "weights": [48, 28, 24],
+      "question": {
+       "page": 32,
+       "box": [12, 145, 994, 999]
+      },
+      "prompt": {
+       "page": 34,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 33,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [36, 24, 40],
+      "question": {
+       "page": 36,
+       "box": [12, 145, 994, 781]
+      },
+      "prompt": {
+       "page": 38,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 37,
+        "tab": "Table 1",
+        "box": [25, 48, 849, 658]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 39,
+       "box": [12, 145, 994, 897]
+      },
+      "prompt": {
+       "page": 41,
+       "box": [12, 145, 514, 168]
+      },
+      "exhibits": [
+       {
+        "page": 40,
+        "tab": "Schedule 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [24, 48, 28],
+      "question": {
+       "page": 42,
+       "box": [12, 145, 994, 843]
+      },
+      "prompt": {
+       "page": 45,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 43,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 44,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [145, 156],
+    "marking": [215, 222],
+    "tasks": [
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 49,
+       "box": [12, 145, 994, 943]
+      },
+      "prompt": {
+       "page": 51,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 50,
+        "tab": "Chart 1",
+        "box": [25, 36, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 52,
+       "box": [12, 145, 994, 927]
+      },
+      "prompt": {
+       "page": 54,
+       "box": [12, 145, 450, 168]
+      },
+      "exhibits": [
+       {
+        "page": 53,
+        "tab": "Chart 1",
+        "box": [25, 36, 892, 824]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 55,
+       "box": [12, 145, 994, 877]
+      },
+      "prompt": {
+       "page": 57,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 56,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 58,
+       "box": [12, 145, 994, 1099]
+      },
+      "prompt": {
+       "page": 61,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 59,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 60,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [157, 168],
+    "marking": [223, 230],
+    "tasks": [
+     {
+      "weights": [44, 56],
+      "question": {
+       "page": 65,
+       "box": [12, 145, 994, 867]
+      },
+      "prompt": {
+       "page": 68,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 66,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 67,
+        "tab": "Graph 1",
+        "box": [27, 67, 889, 810]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 69,
+       "box": [12, 145, 994, 861]
+      },
+      "prompt": {
+       "page": 71,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 70,
+        "tab": "Table 1",
+        "box": [25, 36, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 60],
+      "question": {
+       "page": 72,
+       "box": [12, 145, 994, 877]
+      },
+      "prompt": {
+       "page": 75,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 73,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 74,
+        "tab": "Graphic 1",
+        "box": [27, 67, 889, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 32, 28],
+      "question": {
+       "page": 76,
+       "box": [12, 145, 994, 955]
+      },
+      "prompt": {
+       "page": 80,
+       "box": [12, 145, 501, 168]
+      },
+      "exhibits": [
+       {
+        "page": 77,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 78,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 79,
+        "tab": "Schedule 3",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [169, 179],
+    "marking": [231, 240],
+    "tasks": [
+     {
+      "weights": [32, 52, 16],
+      "question": {
+       "page": 84,
+       "box": [12, 145, 994, 1095]
+      },
+      "prompt": {
+       "page": 87,
+       "box": [12, 145, 476, 168]
+      },
+      "exhibits": [
+       {
+        "page": 85,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 809]
+       },
+       {
+        "page": 86,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 648]
+       }
+      ]
+     },
+     {
+      "weights": [40, 20, 40],
+      "question": {
+       "page": 88,
+       "box": [12, 146, 994, 915]
+      },
+      "prompt": {
+       "page": 90,
+       "box": [12, 145, 590, 168]
+      },
+      "exhibits": [
+       {
+        "page": 89,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 297]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 91,
+       "box": [12, 146, 994, 861]
+      },
+      "prompt": {
+       "page": 93,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 92,
+        "tab": "Schedule 1",
+        "box": [25, 48, 895, 536]
+       }
+      ]
+     },
+     {
+      "weights": [32, 20, 48],
+      "question": {
+       "page": 94,
+       "box": [12, 145, 994, 915]
+      },
+      "prompt": {
+       "page": 97,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 95,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 506]
+       },
+       {
+        "page": 96,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 813]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [180, 192],
+    "marking": [241, 249],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 101,
+       "box": [12, 145, 994, 999]
+      },
+      "prompt": {
+       "page": 103,
+       "box": [12, 145, 516, 168]
+      },
+      "exhibits": [
+       {
+        "page": 102,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 649]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 104,
+       "box": [12, 145, 994, 809]
+      },
+      "prompt": {
+       "page": 107,
+       "box": [12, 145, 510, 168]
+      },
+      "exhibits": [
+       {
+        "page": 105,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 399]
+       },
+       {
+        "page": 106,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 381]
+       }
+      ]
+     },
+     {
+      "weights": [32, 40, 28],
+      "question": {
+       "page": 108,
+       "box": [12, 145, 994, 1039]
+      },
+      "prompt": {
+       "page": 111,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 109,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 362]
+       },
+       {
+        "page": 110,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 892, 420]
+       }
+      ]
+     },
+     {
+      "weights": [52, 24, 24],
+      "question": {
+       "page": 112,
+       "box": [12, 145, 994, 899]
+      },
+      "prompt": {
+       "page": 114,
+       "box": [12, 145, 506, 168]
+      },
+      "exhibits": [
+       {
+        "page": 113,
+        "tab": "Graph 1",
+        "box": [25, 36, 892, 731]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [193, 204],
+    "marking": [250, 256],
+    "tasks": [
+     {
+      "weights": [40, 28, 32],
+      "question": {
+       "page": 118,
+       "box": [12, 145, 994, 974]
+      },
+      "prompt": {
+       "page": 119,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 120,
+       "box": [12, 145, 994, 975]
+      },
+      "prompt": {
+       "page": 124,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 121,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 422]
+       },
+       {
+        "page": 122,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 466]
+       },
+       {
+        "page": 123,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 281]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 125,
+       "box": [12, 145, 994, 812]
+      },
+      "prompt": {
+       "page": 126,
+       "box": [12, 145, 495, 168]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [32, 28, 40],
+      "question": {
+       "page": 127,
+       "box": [12, 145, 994, 1153]
+      },
+      "prompt": {
+       "page": 131,
+       "box": [12, 145, 497, 168]
+      },
+      "exhibits": [
+       {
+        "page": 128,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 498]
+       },
+       {
+        "page": 129,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 388]
+       },
+       {
+        "page": 130,
+        "tab": "Table 3",
+        "box": [27, 80, 892, 541]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2025a",
+  "title": "Nov 2024 & Feb 2025",
+  "company": "BackOffice, backpacks",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_nov_feb_25_full_post_exam_material_108c220524.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-nov24-feb-25-post-exam-materials",
+  "sha256": "c7f750f8210fc4b93b9282c5a05e5464f07587a646823133bab87d4d959c3dfd",
+  "bytes": 24551646,
+  "pages": 308,
+  "preseen": [2, 29],
+  "examiner": [213, 236],
+  "variants": [
+   {
+    "answers": [136, 147],
+    "marking": [237, 249],
+    "tasks": [
+     {
+      "weights": [24, 24, 32, 20],
+      "question": {
+       "page": 32,
+       "box": [12, 146, 994, 1290]
+      },
+      "prompt": {
+       "page": 35,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 33,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 34,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 28, 40],
+      "question": {
+       "page": 36,
+       "box": [12, 146, 994, 1262]
+      },
+      "prompt": {
+       "page": 39,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 37,
+        "tab": "Table 1",
+        "box": [27, 80, 876, 658]
+       },
+       {
+        "page": 38,
+        "tab": "Table 2",
+        "box": [14, 80, 891, 640]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 40,
+       "box": [12, 146, 994, 1125]
+      },
+      "prompt": {
+       "page": 42,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 41,
+        "tab": "Schedule 1",
+        "box": [14, 48, 907, 643]
+       }
+      ]
+     },
+     {
+      "weights": [36, 16, 24, 24],
+      "question": {
+       "page": 43,
+       "box": [12, 146, 994, 1228]
+      },
+      "prompt": {
+       "page": 46,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 44,
+        "tab": "Tables 1 & 2",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 45,
+        "tab": "Tables 3 & 4",
+        "box": [14, 67, 889, 901]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [148, 160],
+    "marking": [250, 262],
+    "tasks": [
+     {
+      "weights": [36, 16, 48],
+      "question": {
+       "page": 50,
+       "box": [12, 146, 994, 1431]
+      },
+      "prompt": {
+       "page": 52,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 51,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [24, 28, 48],
+      "question": {
+       "page": 53,
+       "box": [12, 148, 994, 1356]
+      },
+      "prompt": {
+       "page": 56,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 54,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 55,
+        "tab": "Chart 1",
+        "box": [14, 67, 889, 1204]
+       }
+      ]
+     },
+     {
+      "weights": [32, 28, 40],
+      "question": {
+       "page": 57,
+       "box": [12, 146, 994, 1171]
+      },
+      "prompt": {
+       "page": 60,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 58,
+        "tab": "Table 1",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 59,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [36, 64],
+      "question": {
+       "page": 61,
+       "box": [12, 146, 994, 1059]
+      },
+      "prompt": {
+       "page": 64,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 62,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 63,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 847]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [161, 174],
+    "marking": [263, 274],
+    "tasks": [
+     {
+      "weights": [28, 36, 36],
+      "question": {
+       "page": 68,
+       "box": [12, 146, 994, 1323]
+      },
+      "prompt": {
+       "page": 70,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 69,
+        "tab": "Schedule 1",
+        "box": [25, 55, 793, 487]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 71,
+       "box": [12, 148, 994, 1128]
+      },
+      "prompt": {
+       "page": 74,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 814]
+       },
+       {
+        "page": 73,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 984]
+       }
+      ]
+     },
+     {
+      "weights": [40, 20, 40],
+      "question": {
+       "page": 75,
+       "box": [12, 148, 994, 1084]
+      },
+      "prompt": {
+       "page": 77,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 76,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 78,
+       "box": [12, 148, 994, 1187]
+      },
+      "prompt": {
+       "page": 81,
+       "box": [12, 146, 590, 172]
+      },
+      "exhibits": [
+       {
+        "page": 79,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 863]
+       },
+       {
+        "page": 80,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 1053]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [175, 186],
+    "marking": [275, 285],
+    "tasks": [
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 85,
+       "box": [12, 145, 994, 923]
+      },
+      "prompt": {
+       "page": 87,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 86,
+        "tab": "Schedule 1",
+        "box": [25, 47, 895, 657]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 88,
+       "box": [12, 146, 994, 997]
+      },
+      "prompt": {
+       "page": 91,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 89,
+        "tab": "Chart 1",
+        "box": [27, 66, 889, 947]
+       },
+       {
+        "page": 90,
+        "tab": "Schedule 1",
+        "box": [27, 66, 889, 974]
+       }
+      ]
+     },
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 92,
+       "box": [12, 145, 994, 807]
+      },
+      "prompt": {
+       "page": 95,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 93,
+        "tab": "Table 1",
+        "box": [27, 78, 892, 656]
+       },
+       {
+        "page": 94,
+        "tab": "Table 2",
+        "box": [27, 78, 892, 656]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 96,
+       "box": [12, 145, 994, 803]
+      },
+      "prompt": {
+       "page": 99,
+       "box": [12, 145, 426, 168]
+      },
+      "exhibits": [
+       {
+        "page": 97,
+        "tab": "Schedule 1",
+        "box": [23, 66, 885, 838]
+       },
+       {
+        "page": 98,
+        "tab": "Schedule 2",
+        "box": [23, 79, 888, 657]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [187, 198],
+    "marking": [286, 296],
+    "tasks": [
+     {
+      "weights": [44, 24, 32],
+      "question": {
+       "page": 103,
+       "box": [12, 145, 994, 1153]
+      },
+      "prompt": {
+       "page": 105,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 104,
+        "tab": "Schedule 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [44, 56],
+      "question": {
+       "page": 106,
+       "box": [12, 145, 1002, 683]
+      },
+      "prompt": {
+       "page": 109,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 107,
+        "tab": "Table 1",
+        "box": [27, 80, 891, 658]
+       },
+       {
+        "page": 108,
+        "tab": "Schedule 1",
+        "box": [27, 67, 888, 878]
+       }
+      ]
+     },
+     {
+      "weights": [24, 32, 44],
+      "question": {
+       "page": 110,
+       "box": [12, 145, 994, 1189]
+      },
+      "prompt": {
+       "page": 113,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 111,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 112,
+        "tab": "Graph 1",
+        "box": [27, 67, 889, 914]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 114,
+       "box": [12, 145, 994, 850]
+      },
+      "prompt": {
+       "page": 116,
+       "box": [12, 145, 426, 168]
+      },
+      "exhibits": [
+       {
+        "page": 115,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 732]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [199, 212],
+    "marking": [297, 308],
+    "tasks": [
+     {
+      "weights": [44, 56],
+      "question": {
+       "page": 120,
+       "box": [12, 145, 994, 877]
+      },
+      "prompt": {
+       "page": 123,
+       "box": [12, 145, 426, 168]
+      },
+      "exhibits": [
+       {
+        "page": 121,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 122,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 124,
+       "box": [12, 145, 994, 745]
+      },
+      "prompt": {
+       "page": 126,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 125,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 628]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 127,
+       "box": [12, 145, 994, 981]
+      },
+      "prompt": {
+       "page": 130,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 128,
+        "tab": "Schedule 1",
+        "box": [24, 67, 886, 728]
+       },
+       {
+        "page": 129,
+        "tab": "Schedule 2",
+        "box": [24, 67, 886, 729]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 131,
+       "box": [12, 145, 994, 1017]
+      },
+      "prompt": {
+       "page": 134,
+       "box": [12, 145, 482, 168]
+      },
+      "exhibits": [
+       {
+        "page": 132,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 133,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2024b",
+  "title": "May & August 2024",
+  "company": "Kanann, saddles",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_may_aug_24_post_exam_material_final_b79be7b525.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-may-and-august-2024-post-exam-materials",
+  "sha256": "da0c5e91a8f47422ea14129f51ab18005009c79492170cc686f404b630ef1e94",
+  "bytes": 23962111,
+  "pages": 306,
+  "preseen": [2, 23],
+  "examiner": [207, 230],
+  "variants": [
+   {
+    "answers": [126, 139],
+    "marking": [231, 243],
+    "tasks": [
+     {
+      "weights": [28, 20, 24, 28],
+      "question": {
+       "page": 26,
+       "box": [12, 145, 994, 1001]
+      },
+      "prompt": {
+       "page": 29,
+       "box": [12, 145, 502, 168]
+      },
+      "exhibits": [
+       {
+        "page": 27,
+        "tab": "Diagram 1",
+        "box": [27, 65, 889, 831]
+       },
+       {
+        "page": 28,
+        "tab": "Schedule 1",
+        "box": [27, 78, 892, 656]
+       }
+      ]
+     },
+     {
+      "weights": [48, 32, 20],
+      "question": {
+       "page": 30,
+       "box": [12, 145, 994, 1021]
+      },
+      "prompt": {
+       "page": 32,
+       "box": [12, 146, 502, 169]
+      },
+      "exhibits": [
+       {
+        "page": 31,
+        "tab": "Schedule 1",
+        "box": [25, 34, 892, 904]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 33,
+       "box": [12, 145, 994, 812]
+      },
+      "prompt": {
+       "page": 34,
+       "box": [12, 146, 502, 169]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 36,
+       "box": [12, 146, 994, 955]
+      },
+      "prompt": {
+       "page": 38,
+       "box": [12, 146, 580, 169]
+      },
+      "exhibits": [
+       {
+        "page": 37,
+        "tab": "Table 1",
+        "box": [25, 47, 895, 657]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [140, 154],
+    "marking": [244, 256],
+    "tasks": [
+     {
+      "weights": [20, 48, 32],
+      "question": {
+       "page": 42,
+       "box": [12, 145, 994, 1135]
+      },
+      "prompt": {
+       "page": 46,
+       "box": [12, 146, 502, 169]
+      },
+      "exhibits": [
+       {
+        "page": 43,
+        "tab": "Table 1",
+        "box": [27, 77, 892, 655]
+       },
+       {
+        "page": 44,
+        "tab": "Table 2",
+        "box": [27, 77, 892, 655]
+       },
+       {
+        "page": 45,
+        "tab": "Table 3",
+        "box": [27, 77, 892, 655]
+       }
+      ]
+     },
+     {
+      "weights": [36, 20, 44],
+      "question": {
+       "page": 47,
+       "box": [12, 145, 994, 1075]
+      },
+      "prompt": {
+       "page": 50,
+       "box": [12, 146, 502, 169]
+      },
+      "exhibits": [
+       {
+        "page": 48,
+        "tab": "Table 1",
+        "box": [27, 78, 892, 656]
+       },
+       {
+        "page": 49,
+        "tab": "Table 2",
+        "box": [27, 78, 892, 656]
+       }
+      ]
+     },
+     {
+      "weights": [44, 36, 20],
+      "question": {
+       "page": 51,
+       "box": [12, 145, 994, 921]
+      },
+      "prompt": {
+       "page": 53,
+       "box": [12, 146, 455, 169]
+      },
+      "exhibits": [
+       {
+        "page": 52,
+        "tab": "Schedule 1",
+        "box": [14, 33, 892, 703]
+       }
+      ]
+     },
+     {
+      "weights": [28, 32, 40],
+      "question": {
+       "page": 54,
+       "box": [12, 145, 994, 953]
+      },
+      "prompt": {
+       "page": 56,
+       "box": [12, 146, 446, 169]
+      },
+      "exhibits": [
+       {
+        "page": 55,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [155, 168],
+    "marking": [257, 270],
+    "tasks": [
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 60,
+       "box": [12, 146, 994, 875]
+      },
+      "prompt": {
+       "page": 62,
+       "box": [12, 146, 453, 169]
+      },
+      "exhibits": [
+       {
+        "page": 61,
+        "tab": "Schedule 1",
+        "box": [25, 33, 892, 808]
+       }
+      ]
+     },
+     {
+      "weights": [28, 28, 44],
+      "question": {
+       "page": 63,
+       "box": [12, 146, 994, 1039]
+      },
+      "prompt": {
+       "page": 65,
+       "box": [12, 146, 455, 169]
+      },
+      "exhibits": [
+       {
+        "page": 64,
+        "tab": "Schedule 1 & Table 1",
+        "box": [25, 33, 892, 807]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 66,
+       "box": [12, 145, 994, 821]
+      },
+      "prompt": {
+       "page": 68,
+       "box": [12, 146, 433, 169]
+      },
+      "exhibits": [
+       {
+        "page": 67,
+        "tab": "Table 1",
+        "box": [25, 45, 895, 655]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 69,
+       "box": [12, 146, 994, 937]
+      },
+      "prompt": {
+       "page": 72,
+       "box": [12, 146, 502, 169]
+      },
+      "exhibits": [
+       {
+        "page": 70,
+        "tab": "Table 1",
+        "box": [27, 76, 892, 654]
+       },
+       {
+        "page": 71,
+        "tab": "Table 2",
+        "box": [27, 63, 889, 879]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [169, 180],
+    "marking": [271, 282],
+    "tasks": [
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 76,
+       "box": [12, 145, 994, 1035]
+      },
+      "prompt": {
+       "page": 78,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 77,
+        "tab": "Table 1",
+        "box": [25, 42, 834, 652]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 79,
+       "box": [12, 145, 994, 895]
+      },
+      "prompt": {
+       "page": 82,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 80,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 81,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 83,
+       "box": [12, 145, 994, 811]
+      },
+      "prompt": {
+       "page": 86,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 84,
+        "tab": "Graph 1",
+        "box": [27, 58, 889, 719]
+       },
+       {
+        "page": 85,
+        "tab": "Schedule 1",
+        "box": [27, 58, 889, 757]
+       }
+      ]
+     },
+     {
+      "weights": [48, 24, 28],
+      "question": {
+       "page": 87,
+       "box": [12, 145, 994, 1117]
+      },
+      "prompt": {
+       "page": 90,
+       "box": [12, 145, 645, 168]
+      },
+      "exhibits": [
+       {
+        "page": 88,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 89,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [181, 193],
+    "marking": [283, 294],
+    "tasks": [
+     {
+      "weights": [44, 24, 32],
+      "question": {
+       "page": 94,
+       "box": [12, 145, 994, 1061]
+      },
+      "prompt": {
+       "page": 97,
+       "box": [12, 145, 519, 168]
+      },
+      "exhibits": [
+       {
+        "page": 95,
+        "tab": "Graph 1",
+        "box": [27, 76, 892, 654]
+       },
+       {
+        "page": 96,
+        "tab": "Table 1",
+        "box": [27, 76, 892, 654]
+       }
+      ]
+     },
+     {
+      "weights": [52, 24, 24],
+      "question": {
+       "page": 98,
+       "box": [12, 145, 994, 1053]
+      },
+      "prompt": {
+       "page": 100,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 99,
+        "tab": "Table 1",
+        "box": [25, 47, 895, 657]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 24, 24],
+      "question": {
+       "page": 101,
+       "box": [12, 145, 994, 947]
+      },
+      "prompt": {
+       "page": 105,
+       "box": [12, 145, 589, 168]
+      },
+      "exhibits": [
+       {
+        "page": 102,
+        "tab": "Chart 1",
+        "box": [27, 61, 888, 949]
+       },
+       {
+        "page": 103,
+        "tab": "Table 1",
+        "box": [27, 74, 891, 652]
+       },
+       {
+        "page": 104,
+        "tab": "Table 2",
+        "box": [27, 74, 891, 652]
+       }
+      ]
+     },
+     {
+      "weights": [48, 36, 16],
+      "question": {
+       "page": 106,
+       "box": [12, 145, 994, 843]
+      },
+      "prompt": {
+       "page": 108,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 107,
+        "tab": "Table 1",
+        "box": [25, 36, 892, 730]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [194, 206],
+    "marking": [295, 306],
+    "tasks": [
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 112,
+       "box": [12, 146, 994, 795]
+      },
+      "prompt": {
+       "page": 114,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 113,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [44, 20, 36],
+      "question": {
+       "page": 115,
+       "box": [12, 145, 994, 1169]
+      },
+      "prompt": {
+       "page": 117,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 116,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 12, 24],
+      "question": {
+       "page": 118,
+       "box": [12, 145, 994, 881]
+      },
+      "prompt": {
+       "page": 121,
+       "box": [12, 145, 511, 168]
+      },
+      "exhibits": [
+       {
+        "page": 119,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 120,
+        "tab": "Tables 2 & 3",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 122,
+       "box": [12, 145, 994, 925]
+      },
+      "prompt": {
+       "page": 124,
+       "box": [12, 145, 521, 168]
+      },
+      "exhibits": [
+       {
+        "page": 123,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2024a",
+  "title": "Nov 2023 & Feb 2024",
+  "company": "Personal Best, protein bars",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/Full_post_exam_material_OCS_nov_23_feb_24_83d7713ddc.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-nov23-feb24-post-exam-materials",
+  "sha256": "af962d773c591c97da339e78f36bb0202001b81a5a21d58e9559945300142540",
+  "bytes": 28051954,
+  "pages": 319,
+  "preseen": [188, 217],
+  "examiner": [218, 243],
+  "variants": [
+   {
+    "answers": [110, 122],
+    "marking": [244, 256],
+    "tasks": [
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 4,
+       "box": [12, 145, 994, 979]
+      },
+      "prompt": {
+       "page": 7,
+       "box": [12, 145, 484, 168]
+      },
+      "exhibits": [
+       {
+        "page": 5,
+        "tab": "Table 1",
+        "box": [27, 80, 878, 338]
+       },
+       {
+        "page": 6,
+        "tab": "Table 2",
+        "box": [27, 80, 878, 399]
+       }
+      ]
+     },
+     {
+      "weights": [52, 24, 24],
+      "question": {
+       "page": 8,
+       "box": [12, 145, 994, 971]
+      },
+      "prompt": {
+       "page": 11,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 9,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 642]
+       },
+       {
+        "page": 10,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [48, 24, 28],
+      "question": {
+       "page": 12,
+       "box": [12, 145, 994, 1035]
+      },
+      "prompt": {
+       "page": 15,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 13,
+        "tab": "Chart 1",
+        "box": [27, 67, 889, 1038]
+       },
+       {
+        "page": 14,
+        "tab": "Table 1",
+        "box": [27, 80, 899, 606]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 16,
+       "box": [12, 145, 1002, 611]
+      },
+      "prompt": {
+       "page": 18,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 17,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 722]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [123, 135],
+    "marking": [257, 269],
+    "tasks": [
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 22,
+       "box": [12, 146, 994, 1141]
+      },
+      "prompt": {
+       "page": 25,
+       "box": [12, 145, 484, 168]
+      },
+      "exhibits": [
+       {
+        "page": 23,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 497]
+       },
+       {
+        "page": 24,
+        "tab": "SMT minutes",
+        "box": [27, 67, 889, 973]
+       }
+      ]
+     },
+     {
+      "weights": [36, 64],
+      "question": {
+       "page": 26,
+       "box": [12, 145, 994, 917]
+      },
+      "prompt": {
+       "page": 29,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 27,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 892, 431]
+       },
+       {
+        "page": 28,
+        "tab": "Table 3",
+        "box": [27, 80, 892, 562]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 30,
+       "box": [12, 145, 994, 1023]
+      },
+      "prompt": {
+       "page": 33,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 31,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 397]
+       },
+       {
+        "page": 32,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 995]
+       }
+      ]
+     },
+     {
+      "weights": [28, 36, 36],
+      "question": {
+       "page": 34,
+       "box": [12, 145, 994, 979]
+      },
+      "prompt": {
+       "page": 37,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 35,
+        "tab": "Schedule 1",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 36,
+        "tab": "Schedule 2",
+        "box": [27, 80, 892, 314]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [136, 148],
+    "marking": [270, 280],
+    "tasks": [
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 41,
+       "box": [12, 145, 994, 1035]
+      },
+      "prompt": {
+       "page": 44,
+       "box": [12, 145, 484, 168]
+      },
+      "exhibits": [
+       {
+        "page": 42,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 275]
+       },
+       {
+        "page": 43,
+        "tab": "Chart 1",
+        "box": [27, 67, 889, 1013]
+       }
+      ]
+     },
+     {
+      "weights": [24, 28, 28, 20],
+      "question": {
+       "page": 45,
+       "box": [12, 145, 994, 1107]
+      },
+      "prompt": {
+       "page": 48,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 46,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 47,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 575]
+       }
+      ]
+     },
+     {
+      "weights": [52, 24, 24],
+      "question": {
+       "page": 49,
+       "box": [12, 145, 994, 967]
+      },
+      "prompt": {
+       "page": 52,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 50,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 566]
+       },
+       {
+        "page": 51,
+        "tab": "Schedule 2",
+        "box": [27, 67, 889, 744]
+       }
+      ]
+     },
+     {
+      "weights": [44, 20, 36],
+      "question": {
+       "page": 53,
+       "box": [12, 146, 994, 789]
+      },
+      "prompt": {
+       "page": 55,
+       "box": [12, 145, 485, 168]
+      },
+      "exhibits": [
+       {
+        "page": 54,
+        "tab": "Table 1",
+        "box": [25, 36, 892, 804]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [149, 162],
+    "marking": [281, 294],
+    "tasks": [
+     {
+      "weights": [32, 24, 20, 24],
+      "question": {
+       "page": 59,
+       "box": [12, 148, 1878, 1105]
+      },
+      "prompt": {
+       "page": 62,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 60,
+        "tab": "Tables 1 & 2",
+        "box": [27, 81, 1427, 838]
+       },
+       {
+        "page": 61,
+        "tab": "Schedule 1",
+        "box": [27, 81, 1521, 939]
+       }
+      ]
+     },
+     {
+      "weights": [36, 40, 24],
+      "question": {
+       "page": 63,
+       "box": [12, 146, 1878, 871]
+      },
+      "prompt": {
+       "page": 66,
+       "box": [12, 146, 608, 172]
+      },
+      "exhibits": [
+       {
+        "page": 64,
+        "tab": "Table 1",
+        "box": [27, 80, 1492, 564]
+       },
+       {
+        "page": 65,
+        "tab": "Chart 1",
+        "box": [27, 67, 1512, 1152]
+       }
+      ]
+     },
+     {
+      "weights": [36, 44, 20],
+      "question": {
+       "page": 67,
+       "box": [12, 148, 1878, 905]
+      },
+      "prompt": {
+       "page": 70,
+       "box": [12, 146, 529, 172]
+      },
+      "exhibits": [
+       {
+        "page": 68,
+        "tab": "Chart 1",
+        "box": [27, 67, 1275, 999]
+       },
+       {
+        "page": 69,
+        "tab": "Table 1",
+        "box": [27, 80, 1278, 707]
+       }
+      ]
+     },
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 71,
+       "box": [12, 146, 1878, 1099]
+      },
+      "prompt": {
+       "page": 74,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Table 1",
+        "box": [27, 79, 1373, 790]
+       },
+       {
+        "page": 73,
+        "tab": "Table 2",
+        "box": [27, 79, 1373, 870]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [163, 174],
+    "marking": [295, 307],
+    "tasks": [
+     {
+      "weights": [48, 32, 20],
+      "question": {
+       "page": 78,
+       "box": [12, 146, 1878, 1240]
+      },
+      "prompt": {
+       "page": 81,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 79,
+        "tab": "Schedule 1",
+        "box": [27, 68, 1472, 940]
+       },
+       {
+        "page": 80,
+        "tab": "Schedule 2",
+        "box": [27, 81, 1475, 564]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 82,
+       "box": [12, 146, 1878, 965]
+      },
+      "prompt": {
+       "page": 84,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 83,
+        "tab": "Table 1",
+        "box": [25, 49, 1150, 442]
+       }
+      ]
+     },
+     {
+      "weights": [20, 36, 44],
+      "question": {
+       "page": 85,
+       "box": [12, 146, 1878, 977]
+      },
+      "prompt": {
+       "page": 87,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 86,
+        "tab": "Schedule 1",
+        "box": [25, 36, 1389, 984]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 88,
+       "box": [12, 146, 1878, 1092]
+      },
+      "prompt": {
+       "page": 90,
+       "box": [12, 146, 529, 172]
+      },
+      "exhibits": [
+       {
+        "page": 89,
+        "tab": "Table 1",
+        "box": [25, 48, 1011, 511]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [175, 187],
+    "marking": [308, 319],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 94,
+       "box": [12, 146, 1878, 1078]
+      },
+      "prompt": {
+       "page": 96,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 95,
+        "tab": "Table 1",
+        "box": [25, 48, 1318, 585]
+       }
+      ]
+     },
+     {
+      "weights": [40, 28, 32],
+      "question": {
+       "page": 97,
+       "box": [12, 146, 1878, 899]
+      },
+      "prompt": {
+       "page": 100,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 98,
+        "tab": "Table 1",
+        "box": [27, 80, 931, 401]
+       },
+       {
+        "page": 99,
+        "tab": "Table 2",
+        "box": [27, 80, 931, 473]
+       }
+      ]
+     },
+     {
+      "weights": [32, 24, 44],
+      "question": {
+       "page": 101,
+       "box": [12, 148, 1878, 1264]
+      },
+      "prompt": {
+       "page": 104,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 102,
+        "tab": "Table 1",
+        "box": [27, 80, 946, 790]
+       },
+       {
+        "page": 103,
+        "tab": "Graph 1",
+        "box": [27, 67, 1147, 968]
+       }
+      ]
+     },
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 105,
+       "box": [12, 146, 1878, 824]
+      },
+      "prompt": {
+       "page": 108,
+       "box": [12, 146, 598, 172]
+      },
+      "exhibits": [
+       {
+        "page": 106,
+        "tab": "Table 1",
+        "box": [27, 81, 1195, 638]
+       },
+       {
+        "page": 107,
+        "tab": "Table 2",
+        "box": [20, 61, 958, 490]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2023b",
+  "title": "May & August 2023",
+  "company": "Tractor maker",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_May_Aug_23_post_exam_materials_complete_1951c65cee.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-may-august-2023-post-exam-materials",
+  "sha256": "f49d2756404afcb8e2d94205c9b16c94da51ec5b6bc0ce9881067f99440c8b42",
+  "bytes": 29049805,
+  "pages": 320,
+  "preseen": [2, 27],
+  "examiner": [214, 234],
+  "variants": [
+   {
+    "answers": [135, 147],
+    "marking": [235, 249],
+    "tasks": [
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 30,
+       "box": [12, 146, 994, 1463]
+      },
+      "prompt": {
+       "page": 34,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 31,
+        "tab": "Table 1",
+        "box": [27, 80, 907, 658]
+       },
+       {
+        "page": 32,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 730]
+       },
+       {
+        "page": 33,
+        "tab": "Table 3",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 40, 20],
+      "question": {
+       "page": 35,
+       "box": [12, 146, 994, 1187]
+      },
+      "prompt": {
+       "page": 38,
+       "box": [12, 146, 597, 172]
+      },
+      "exhibits": [
+       {
+        "page": 36,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 598]
+       },
+       {
+        "page": 37,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 610]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 39,
+       "box": [12, 146, 994, 1190]
+      },
+      "prompt": null,
+      "exhibits": [
+       {
+        "page": 40,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 478]
+       },
+       {
+        "page": 41,
+        "tab": "Biography Extract",
+        "box": [27, 80, 892, 623]
+       }
+      ]
+     },
+     {
+      "weights": [32, 20, 48],
+      "question": {
+       "page": 42,
+       "box": [12, 146, 994, 990]
+      },
+      "prompt": {
+       "page": 45,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 43,
+        "tab": "Tables 1 & 2",
+        "box": [27, 67, 889, 721]
+       },
+       {
+        "page": 44,
+        "tab": "Table 3",
+        "box": [27, 67, 889, 691]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [148, 160],
+    "marking": [250, 265],
+    "tasks": [
+     {
+      "weights": [40, 20, 40],
+      "question": {
+       "page": 49,
+       "box": [12, 146, 994, 1184]
+      },
+      "prompt": {
+       "page": 52,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 50,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 540]
+       },
+       {
+        "page": 51,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 892, 463]
+       }
+      ]
+     },
+     {
+      "weights": [48, 32, 20],
+      "question": {
+       "page": 53,
+       "box": [12, 130, 995, 1420]
+      },
+      "prompt": {
+       "page": 56,
+       "box": [12, 146, 597, 172]
+      },
+      "exhibits": [
+       {
+        "page": 54,
+        "tab": "Table 1",
+        "box": [27, 80, 907, 646]
+       },
+       {
+        "page": 55,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 378]
+       }
+      ]
+     },
+     {
+      "weights": [48, 28, 24],
+      "question": {
+       "page": 57,
+       "box": [12, 146, 994, 1146]
+      },
+      "prompt": {
+       "page": 60,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 58,
+        "tab": "Table 1",
+        "box": [25, 48, 856, 493]
+       }
+      ]
+     },
+     {
+      "weights": [28, 36, 36],
+      "question": {
+       "page": 61,
+       "box": [12, 146, 994, 1259]
+      },
+      "prompt": {
+       "page": 64,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 62,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 610]
+       },
+       {
+        "page": 63,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [161, 174],
+    "marking": [266, 279],
+    "tasks": [
+     {
+      "weights": [56, 44],
+      "question": {
+       "page": 68,
+       "box": [12, 146, 994, 872]
+      },
+      "prompt": {
+       "page": 70,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 69,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 568]
+       }
+      ]
+     },
+     {
+      "weights": [28, 28, 44],
+      "question": {
+       "page": 71,
+       "box": [12, 146, 994, 1400]
+      },
+      "prompt": {
+       "page": 75,
+       "box": [12, 146, 597, 172]
+      },
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 440]
+       },
+       {
+        "page": 73,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 550]
+       },
+       {
+        "page": 74,
+        "tab": "Tables 3 & 4",
+        "box": [27, 80, 907, 546]
+       }
+      ]
+     },
+     {
+      "weights": [32, 20, 48],
+      "question": {
+       "page": 76,
+       "box": [12, 148, 994, 1356]
+      },
+      "prompt": {
+       "page": 78,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 77,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 441]
+       }
+      ]
+     },
+     {
+      "weights": [32, 28, 40],
+      "question": {
+       "page": 79,
+       "box": [12, 146, 994, 1218]
+      },
+      "prompt": {
+       "page": 82,
+       "box": [12, 146, 592, 172]
+      },
+      "exhibits": [
+       {
+        "page": 80,
+        "tab": "Table 1",
+        "box": [27, 67, 889, 658]
+       },
+       {
+        "page": 81,
+        "tab": "Table 2",
+        "box": [14, 67, 889, 1162]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [175, 188],
+    "marking": [280, 293],
+    "tasks": [
+     {
+      "weights": [20, 24, 24, 32],
+      "question": {
+       "page": 86,
+       "box": [12, 146, 1878, 949]
+      },
+      "prompt": {
+       "page": 88,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 87,
+        "tab": "Chart 1",
+        "box": [27, 80, 1360, 935]
+       }
+      ]
+     },
+     {
+      "weights": [28, 32, 40],
+      "question": {
+       "page": 89,
+       "box": [12, 146, 1878, 1265]
+      },
+      "prompt": {
+       "page": 91,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 90,
+        "tab": "Tables 1 & 2",
+        "box": [25, 48, 1230, 920]
+       }
+      ]
+     },
+     {
+      "weights": [76, 24],
+      "question": {
+       "page": 92,
+       "box": [12, 146, 1878, 1044]
+      },
+      "prompt": {
+       "page": 94,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 93,
+        "tab": "Tables 1 & 2",
+        "box": [25, 48, 1348, 939]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 95,
+       "box": [12, 146, 1878, 993]
+      },
+      "prompt": {
+       "page": 99,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 96,
+        "tab": "Graph 1",
+        "box": [28, 67, 1675, 939]
+       },
+       {
+        "page": 97,
+        "tab": "Table 1",
+        "box": [28, 80, 948, 939]
+       },
+       {
+        "page": 98,
+        "tab": "Tables 2 & 3",
+        "box": [28, 80, 948, 697]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [189, 200],
+    "marking": [294, 307],
+    "tasks": [
+     {
+      "weights": [44, 28, 28],
+      "question": {
+       "page": 103,
+       "box": [12, 146, 1878, 1176]
+      },
+      "prompt": {
+       "page": 105,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 104,
+        "tab": "Table 1",
+        "box": [25, 48, 934, 507]
+       }
+      ]
+     },
+     {
+      "weights": [64, 36],
+      "question": {
+       "page": 106,
+       "box": [12, 146, 1878, 896]
+      },
+      "prompt": {
+       "page": 108,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 107,
+        "tab": "Schedule 1",
+        "box": [25, 36, 1646, 939]
+       }
+      ]
+     },
+     {
+      "weights": [28, 32, 40],
+      "question": {
+       "page": 109,
+       "box": [12, 146, 1878, 993]
+      },
+      "prompt": {
+       "page": 112,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 110,
+        "tab": "Schedule 1",
+        "box": [27, 67, 1696, 1116]
+       },
+       {
+        "page": 111,
+        "tab": "Table 1",
+        "box": [27, 80, 1699, 939]
+       }
+      ]
+     },
+     {
+      "weights": [36, 40, 24],
+      "question": {
+       "page": 113,
+       "box": [12, 146, 1878, 1015]
+      },
+      "prompt": {
+       "page": 115,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 114,
+        "tab": "Chart 1",
+        "box": [25, 36, 1185, 1102]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [201, 213],
+    "marking": [308, 320],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 119,
+       "box": [12, 146, 1878, 1009]
+      },
+      "prompt": {
+       "page": 121,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 120,
+        "tab": "Table 1",
+        "box": [25, 48, 1702, 689]
+       }
+      ]
+     },
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 122,
+       "box": [12, 146, 1878, 1143]
+      },
+      "prompt": {
+       "page": 124,
+       "box": [12, 146, 608, 172]
+      },
+      "exhibits": [
+       {
+        "page": 123,
+        "tab": "Tables 1 & 2",
+        "box": [14, 36, 847, 568]
+       }
+      ]
+     },
+     {
+      "weights": [36, 16, 48],
+      "question": {
+       "page": 125,
+       "box": [12, 146, 1878, 799]
+      },
+      "prompt": {
+       "page": 128,
+       "box": [12, 146, 603, 172]
+      },
+      "exhibits": [
+       {
+        "page": 126,
+        "tab": "Schedule 1",
+        "box": [28, 80, 737, 449]
+       },
+       {
+        "page": 127,
+        "tab": "Table 1",
+        "box": [28, 80, 994, 497]
+       }
+      ]
+     },
+     {
+      "weights": [36, 40, 24],
+      "question": {
+       "page": 129,
+       "box": [12, 146, 1878, 1118]
+      },
+      "prompt": {
+       "page": 133,
+       "box": [12, 146, 534, 172]
+      },
+      "exhibits": [
+       {
+        "page": 130,
+        "tab": "Table 1",
+        "box": [28, 80, 1165, 760]
+       },
+       {
+        "page": 131,
+        "tab": "Table 2",
+        "box": [28, 80, 1165, 760]
+       },
+       {
+        "page": 132,
+        "tab": "Tables 3 & 4",
+        "box": [28, 80, 1165, 760]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2023a",
+  "title": "Nov 2022 & Feb 2023",
+  "company": "FireWorks",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_Nov_22_Feb_23_final_full_post_exam_materials_a9c2d81e5c.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-nov22-feb23-post-exam-material",
+  "sha256": "18226131782ce51e543986dbb34b5c783f58b8d00ebbc464178f4c08e1d54b28",
+  "bytes": 26089588,
+  "pages": 310,
+  "preseen": [2, 31],
+  "examiner": [215, 240],
+  "variants": [
+   {
+    "answers": [137, 148],
+    "marking": [241, 254],
+    "tasks": [
+     {
+      "weights": [64, 12, 24],
+      "question": {
+       "page": 34,
+       "box": [12, 145, 994, 1181]
+      },
+      "prompt": {
+       "page": 36,
+       "box": [12, 145, 461, 168]
+      },
+      "exhibits": [
+       {
+        "page": 35,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 990]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 37,
+       "box": [12, 145, 994, 1158]
+      },
+      "prompt": {
+       "page": 40,
+       "box": [12, 145, 525, 168]
+      },
+      "exhibits": [
+       {
+        "page": 38,
+        "tab": "Graph 1",
+        "box": [27, 67, 889, 728]
+       },
+       {
+        "page": 39,
+        "tab": "Schedule 1",
+        "box": [27, 80, 892, 555]
+       }
+      ]
+     },
+     {
+      "weights": [36, 32, 32],
+      "question": {
+       "page": 41,
+       "box": [12, 146, 994, 925]
+      },
+      "prompt": {
+       "page": 43,
+       "box": [12, 145, 517, 168]
+      },
+      "exhibits": [
+       {
+        "page": 42,
+        "tab": "Table 1",
+        "box": [25, 36, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 44,
+       "box": [12, 145, 994, 825]
+      },
+      "prompt": {
+       "page": 47,
+       "box": [12, 145, 517, 168]
+      },
+      "exhibits": [
+       {
+        "page": 45,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 795]
+       },
+       {
+        "page": 46,
+        "tab": "Chart 1",
+        "box": [27, 67, 889, 840]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [149, 163],
+    "marking": [255, 265],
+    "tasks": [
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 51,
+       "box": [12, 145, 994, 1039]
+      },
+      "prompt": {
+       "page": 54,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 52,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 543]
+       },
+       {
+        "page": 53,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 498]
+       }
+      ]
+     },
+     {
+      "weights": [44, 44, 12],
+      "question": {
+       "page": 55,
+       "box": [12, 145, 994, 941]
+      },
+      "prompt": {
+       "page": 58,
+       "box": [12, 145, 461, 168]
+      },
+      "exhibits": [
+       {
+        "page": 56,
+        "tab": "Table 1",
+        "box": [27, 80, 849, 463]
+       },
+       {
+        "page": 57,
+        "tab": "Schedule 1",
+        "box": [27, 67, 846, 811]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 59,
+       "box": [12, 146, 994, 1100]
+      },
+      "prompt": {
+       "page": 61,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 60,
+        "tab": "Tables 1 & 2",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [36, 16, 48],
+      "question": {
+       "page": 62,
+       "box": [12, 145, 994, 1151]
+      },
+      "prompt": {
+       "page": 64,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 63,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 456]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [164, 178],
+    "marking": [266, 277],
+    "tasks": [
+     {
+      "weights": [28, 24, 20, 28],
+      "question": {
+       "page": 68,
+       "box": [12, 145, 994, 1123]
+      },
+      "prompt": {
+       "page": 71,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 69,
+        "tab": "Graph 1",
+        "box": [27, 67, 889, 728]
+       },
+       {
+        "page": 70,
+        "tab": "Tables 1 & 2",
+        "box": [27, 67, 889, 731]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 72,
+       "box": [12, 145, 994, 1117]
+      },
+      "prompt": {
+       "page": 75,
+       "box": [12, 145, 517, 168]
+      },
+      "exhibits": [
+       {
+        "page": 73,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 299]
+       },
+       {
+        "page": 74,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 342]
+       }
+      ]
+     },
+     {
+      "weights": [28, 20, 52],
+      "question": {
+       "page": 76,
+       "box": [12, 146, 994, 981]
+      },
+      "prompt": {
+       "page": 79,
+       "box": [12, 145, 525, 168]
+      },
+      "exhibits": [
+       {
+        "page": 77,
+        "tab": "Table 1",
+        "box": [27, 67, 889, 828]
+       },
+       {
+        "page": 78,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 854]
+       }
+      ]
+     },
+     {
+      "weights": [44, 32, 24],
+      "question": {
+       "page": 80,
+       "box": [12, 146, 994, 1137]
+      },
+      "prompt": {
+       "page": 83,
+       "box": [12, 145, 508, 168]
+      },
+      "exhibits": [
+       {
+        "page": 81,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 411]
+       },
+       {
+        "page": 82,
+        "tab": "Table 2",
+        "box": [27, 80, 893, 406]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [179, 189],
+    "marking": [278, 291],
+    "tasks": [
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 87,
+       "box": [12, 148, 994, 1400]
+      },
+      "prompt": {
+       "page": 90,
+       "box": [12, 146, 699, 172]
+      },
+      "exhibits": [
+       {
+        "page": 88,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 89,
+        "tab": "Chart 1",
+        "box": [14, 67, 889, 850]
+       }
+      ]
+     },
+     {
+      "weights": [32, 32, 36],
+      "question": {
+       "page": 92,
+       "box": [12, 146, 994, 951]
+      },
+      "prompt": {
+       "page": 93,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [32, 20, 48],
+      "question": {
+       "page": 94,
+       "box": [12, 146, 994, 1328]
+      },
+      "prompt": {
+       "page": 96,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 95,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 658]
+       }
+      ]
+     },
+     {
+      "weights": [36, 24, 40],
+      "question": {
+       "page": 97,
+       "box": [12, 146, 994, 1278]
+      },
+      "prompt": {
+       "page": 100,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 98,
+        "tab": "Tables 1, 2, 3",
+        "box": [28, 67, 890, 817]
+       },
+       {
+        "page": 99,
+        "tab": "Table 4",
+        "box": [28, 80, 893, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [190, 201],
+    "marking": [292, 302],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 104,
+       "box": [12, 146, 994, 1153]
+      },
+      "prompt": {
+       "page": 106,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 105,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 766]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 107,
+       "box": [12, 146, 994, 1153]
+      },
+      "prompt": {
+       "page": 110,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 108,
+        "tab": "Table 1",
+        "box": [14, 67, 949, 640]
+       },
+       {
+        "page": 109,
+        "tab": "Chart 1",
+        "box": [14, 67, 889, 1159]
+       }
+      ]
+     },
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 111,
+       "box": [12, 146, 994, 1193]
+      },
+      "prompt": {
+       "page": 115,
+       "box": [12, 146, 563, 172]
+      },
+      "exhibits": [
+       {
+        "page": 112,
+        "tab": "Table 1",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 114,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 713]
+       }
+      ]
+     },
+     {
+      "weights": [36, 40, 24],
+      "question": {
+       "page": 116,
+       "box": [12, 148, 994, 1183]
+      },
+      "prompt": {
+       "page": 119,
+       "box": [12, 146, 636, 172]
+      },
+      "exhibits": [
+       {
+        "page": 117,
+        "tab": "Schedule 1",
+        "box": [15, 67, 890, 1097]
+       },
+       {
+        "page": 118,
+        "tab": "Schedule 2",
+        "box": [15, 67, 890, 952]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [202, 214],
+    "marking": [303, 310],
+    "tasks": [
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 123,
+       "box": [12, 146, 994, 1269]
+      },
+      "prompt": {
+       "page": 125,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 124,
+        "tab": "Schedule 1",
+        "box": [26, 48, 896, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 126,
+       "box": [12, 146, 994, 1290]
+      },
+      "prompt": {
+       "page": 129,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 127,
+        "tab": "Tables 1 & 2",
+        "box": [14, 80, 907, 640]
+       },
+       {
+        "page": 128,
+        "tab": "Table 3",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [48, 32, 20],
+      "question": {
+       "page": 130,
+       "box": [12, 146, 994, 1484]
+      },
+      "prompt": {
+       "page": 132,
+       "box": [12, 146, 635, 172]
+      },
+      "exhibits": [
+       {
+        "page": 131,
+        "tab": "Graph 1",
+        "box": [14, 36, 892, 683]
+       }
+      ]
+     },
+     {
+      "weights": [36, 20, 44],
+      "question": {
+       "page": 133,
+       "box": [12, 146, 994, 1194]
+      },
+      "prompt": {
+       "page": 135,
+       "box": [12, 146, 636, 172]
+      },
+      "exhibits": [
+       {
+        "page": 134,
+        "tab": "Schedule 1",
+        "box": [15, 36, 893, 1010]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2022b",
+  "title": "May & August 2022",
+  "company": "Meals@Home, meal kits",
+  "url": "https://cima-planner-production.s3.eu-west-1.amazonaws.com/OCS_may_aug_22_post_exam_combined_full_fd2121b17d.pdf",
+  "hub": "https://hub.cimaglobal.com/resources/ocs-may-august-2022-full-post-exam-materials",
+  "sha256": "3e9d6a9711068b9943914425676b53823643787af2c489412ee0fb8f8de1496a",
+  "bytes": 23309185,
+  "pages": 303,
+  "preseen": [2, 28],
+  "examiner": [203, 223],
+  "variants": [
+   {
+    "answers": [129, 140],
+    "marking": [224, 235],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 31,
+       "box": [12, 145, 994, 931]
+      },
+      "prompt": {
+       "page": 33,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 32,
+        "tab": "Table 1",
+        "box": [25, 48, 895, 648]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 34,
+       "box": [12, 145, 994, 857]
+      },
+      "prompt": {
+       "page": 37,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 35,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 36,
+        "tab": "Table 2",
+        "box": [27, 67, 889, 938]
+       }
+      ]
+     },
+     {
+      "weights": [36, 28, 36],
+      "question": {
+       "page": 38,
+       "box": [12, 145, 994, 915]
+      },
+      "prompt": {
+       "page": 40,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 39,
+        "tab": "Tables 1 & 2",
+        "box": [25, 48, 907, 631]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 41,
+       "box": [12, 145, 994, 925]
+      },
+      "prompt": {
+       "page": 44,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 42,
+        "tab": "Tables 1 & 2",
+        "box": [27, 67, 889, 828]
+       },
+       {
+        "page": 43,
+        "tab": "Tables 3 & 4",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [141, 153],
+    "marking": [236, 249],
+    "tasks": [
+     {
+      "weights": [48, 32, 20],
+      "question": {
+       "page": 48,
+       "box": [12, 145, 994, 1132]
+      },
+      "prompt": {
+       "page": 49,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [36, 24, 40],
+      "question": {
+       "page": 50,
+       "box": [12, 145, 994, 841]
+      },
+      "prompt": {
+       "page": 53,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 51,
+        "tab": "Chart 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 52,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [32, 36, 32],
+      "question": {
+       "page": 54,
+       "box": [12, 145, 994, 979]
+      },
+      "prompt": {
+       "page": 56,
+       "box": [12, 145, 451, 168]
+      },
+      "exhibits": [
+       {
+        "page": 55,
+        "tab": "Graph 1",
+        "box": [25, 36, 892, 861]
+       }
+      ]
+     },
+     {
+      "weights": [76, 24],
+      "question": {
+       "page": 57,
+       "box": [12, 145, 994, 1205]
+      },
+      "prompt": {
+       "page": 59,
+       "box": [12, 145, 451, 168]
+      },
+      "exhibits": [
+       {
+        "page": 58,
+        "tab": "Tables 1 & 2",
+        "box": [25, 36, 892, 807]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [154, 165],
+    "marking": [250, 262],
+    "tasks": [
+     {
+      "weights": [32, 20, 48],
+      "question": {
+       "page": 63,
+       "box": [12, 145, 994, 1057]
+      },
+      "prompt": {
+       "page": 66,
+       "box": [12, 145, 498, 168]
+      },
+      "exhibits": [
+       {
+        "page": 64,
+        "tab": "Graph 1",
+        "box": [27, 80, 907, 658]
+       },
+       {
+        "page": 65,
+        "tab": "Schedule 1",
+        "box": [14, 67, 889, 870]
+       }
+      ]
+     },
+     {
+      "weights": [48, 52],
+      "question": {
+       "page": 67,
+       "box": [12, 145, 994, 987]
+      },
+      "prompt": {
+       "page": 70,
+       "box": [12, 145, 451, 168]
+      },
+      "exhibits": [
+       {
+        "page": 68,
+        "tab": "Chart 1",
+        "box": [27, 67, 877, 768]
+       },
+       {
+        "page": 69,
+        "tab": "Schedule 1",
+        "box": [27, 67, 877, 818]
+       }
+      ]
+     },
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 71,
+       "box": [12, 145, 994, 1193]
+      },
+      "prompt": {
+       "page": 74,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 72,
+        "tab": "Table 1",
+        "box": [27, 80, 892, 658]
+       },
+       {
+        "page": 73,
+        "tab": "Table 2",
+        "box": [27, 80, 892, 658]
+       }
+      ]
+     },
+     {
+      "weights": [40, 36, 24],
+      "question": {
+       "page": 75,
+       "box": [12, 145, 994, 1151]
+      },
+      "prompt": {
+       "page": 78,
+       "box": [12, 145, 498, 168]
+      },
+      "exhibits": [
+       {
+        "page": 76,
+        "tab": "Tables 1 & 2",
+        "box": [27, 80, 879, 482]
+       },
+       {
+        "page": 77,
+        "tab": "Table 3",
+        "box": [27, 80, 879, 653]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [166, 177],
+    "marking": [263, 275],
+    "tasks": [
+     {
+      "weights": [40, 28, 32],
+      "question": {
+       "page": 82,
+       "box": [12, 145, 994, 1038]
+      },
+      "prompt": {
+       "page": 83,
+       "box": [12, 145, 544, 168]
+      },
+      "exhibits": []
+     },
+     {
+      "weights": [40, 40, 20],
+      "question": {
+       "page": 84,
+       "box": [12, 145, 994, 881]
+      },
+      "prompt": {
+       "page": 87,
+       "box": [12, 145, 451, 168]
+      },
+      "exhibits": [
+       {
+        "page": 85,
+        "tab": "Tables 1 & 2",
+        "box": [35, 89, 674, 428]
+       },
+       {
+        "page": 86,
+        "tab": "Tables 3 & 4",
+        "box": [33, 67, 889, 695]
+       }
+      ]
+     },
+     {
+      "weights": [28, 24, 48],
+      "question": {
+       "page": 88,
+       "box": [12, 145, 994, 961]
+      },
+      "prompt": {
+       "page": 91,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 89,
+        "tab": "Chart 1",
+        "box": [34, 67, 889, 842]
+       },
+       {
+        "page": 90,
+        "tab": "Schedule 1",
+        "box": [33, 67, 889, 716]
+       }
+      ]
+     },
+     {
+      "weights": [40, 24, 36],
+      "question": {
+       "page": 92,
+       "box": [12, 145, 994, 1215]
+      },
+      "prompt": {
+       "page": 94,
+       "box": [12, 145, 560, 168]
+      },
+      "exhibits": [
+       {
+        "page": 93,
+        "tab": "Table 1",
+        "box": [32, 57, 621, 331]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [178, 189],
+    "marking": [276, 288],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 98,
+       "box": [12, 145, 994, 965]
+      },
+      "prompt": {
+       "page": 100,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 99,
+        "tab": "Table 1 & Chart 1",
+        "box": [34, 36, 892, 811]
+       }
+      ]
+     },
+     {
+      "weights": [36, 44, 20],
+      "question": {
+       "page": 101,
+       "box": [12, 145, 994, 975]
+      },
+      "prompt": {
+       "page": 103,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 102,
+        "tab": "Table 1",
+        "box": [34, 56, 622, 287]
+       }
+      ]
+     },
+     {
+      "weights": [36, 36, 28],
+      "question": {
+       "page": 104,
+       "box": [12, 145, 994, 947]
+      },
+      "prompt": {
+       "page": 106,
+       "box": [12, 145, 741, 168]
+      },
+      "exhibits": [
+       {
+        "page": 105,
+        "tab": "Tables 1 & 2",
+        "box": [36, 36, 892, 747]
+       }
+      ]
+     },
+     {
+      "weights": [56, 44],
+      "question": {
+       "page": 107,
+       "box": [12, 145, 994, 897]
+      },
+      "prompt": {
+       "page": 109,
+       "box": [12, 145, 507, 168]
+      },
+      "exhibits": [
+       {
+        "page": 108,
+        "tab": "Table 1",
+        "box": [33, 56, 622, 646]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "answers": [190, 202],
+    "marking": [289, 303],
+    "tasks": [
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 113,
+       "box": [12, 145, 994, 789]
+      },
+      "prompt": {
+       "page": 116,
+       "box": [12, 145, 498, 168]
+      },
+      "exhibits": [
+       {
+        "page": 114,
+        "tab": "Table 1",
+        "box": [32, 87, 672, 562]
+       },
+       {
+        "page": 115,
+        "tab": "Table 2",
+        "box": [35, 87, 799, 513]
+       }
+      ]
+     },
+     {
+      "weights": [52, 48],
+      "question": {
+       "page": 117,
+       "box": [12, 145, 994, 1029]
+      },
+      "prompt": {
+       "page": 119,
+       "box": [12, 145, 486, 168]
+      },
+      "exhibits": [
+       {
+        "page": 118,
+        "tab": "Schedule 1",
+        "box": [25, 36, 892, 827]
+       }
+      ]
+     },
+     {
+      "weights": [52, 24, 24],
+      "question": {
+       "page": 120,
+       "box": [12, 145, 994, 909]
+      },
+      "prompt": {
+       "page": 123,
+       "box": [12, 145, 451, 168]
+      },
+      "exhibits": [
+       {
+        "page": 121,
+        "tab": "Tables 1 & 2",
+        "box": [34, 87, 623, 628]
+       },
+       {
+        "page": 122,
+        "tab": "Table 3",
+        "box": [34, 89, 623, 516]
+       }
+      ]
+     },
+     {
+      "weights": [32, 16, 24, 28],
+      "question": {
+       "page": 124,
+       "box": [12, 145, 994, 1025]
+      },
+      "prompt": {
+       "page": 127,
+       "box": [12, 145, 498, 168]
+      },
+      "exhibits": [
+       {
+        "page": 125,
+        "tab": "Table 1",
+        "box": [34, 89, 624, 417]
+       },
+       {
+        "page": 126,
+        "tab": "Table 2",
+        "box": [36, 89, 625, 408]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

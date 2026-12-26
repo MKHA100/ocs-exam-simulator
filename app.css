@@ -1,0 +1,122 @@
+:root{--blue:#006ead;--bar:#82acde;--ui:Verdana,Tahoma,"DejaVu Sans",Geneva,sans-serif;--z:1}
+*{box-sizing:border-box}
+html,body,#app{height:100%;margin:0}
+body{font:15px/1.4 Arial,Helvetica,sans-serif;color:#000;background:#fff;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid #ffd800;outline-offset:1px}
+svg{width:1.15em;height:1.15em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+[hidden]{display:none!important}
+
+/* exam frame */
+.exam{display:flex;flex-direction:column;height:100%}
+.head{background:var(--blue);color:#fff;font:20px var(--ui);display:flex;justify-content:space-between;align-items:center;min-height:45px;padding:0 4px 0 6px;border-bottom:2px solid #fff}
+.head .title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.head .status{font-size:15.5px;line-height:21px;text-align:right;white-space:nowrap;padding-left:20px}
+.tools{background:var(--bar);min-height:33px;display:flex;align-items:center;gap:6px;padding:0 6px}
+.tools button{background:none;border:0;color:#fff;font:bold 14.5px var(--ui);padding:4px 3px}
+.body{flex:1;min-height:0;display:flex;flex-direction:column}
+.foot{background:var(--blue);color:#fff;min-height:35px;display:flex;align-items:stretch;font:18px var(--ui)}
+.foot button{background:none;border:0;color:#fff;font:inherit;padding:0 10px}
+.foot .left button{border-right:2px solid #fff;height:100%}
+.foot .right{margin-left:auto;display:flex}
+.foot .right button{border-left:2px solid #fff}
+.tools button:hover,.foot button:hover,.wfoot button:hover{color:#ff0}
+u{text-underline-offset:2px}
+.scroll{flex:1;min-height:0;overflow:auto;padding:16px 18px}
+.scroll img,.prompt img{display:block;height:auto;max-width:100%}
+.refs{padding:19px 18px 0;display:flex;gap:18px}
+.refs button{background:var(--bar);border:1px solid var(--blue);color:#fff;font:bold 16px var(--ui);padding:3px 16px;height:30px}
+.refs button:hover{color:#ff0}
+.centre{text-align:center;padding:40px 20px;font-size:17px}
+.centre h1{font-size:30px;margin:60px 0 34px}
+.structure{border-collapse:collapse;margin:22px 4px;font-size:18px}
+.structure th{background:#fce4d6;width:127px;vertical-align:top;padding:2px 8px}
+.structure th,.structure td{border:1px solid #000;text-align:center}
+.structure td{padding:9px 8px;vertical-align:top}
+.structuretext{max-width:985px;font-size:16.5px}
+.paperhtml{max-width:calc(1000px*var(--z));font-size:calc(15px*var(--z))}
+.paperhtml .email{border:1px solid #000;padding:14px 16px;margin:12px 0}
+.paperhtml .weight{text-align:right;font-weight:bold;font-style:italic}
+.paperhtml table{border-collapse:collapse}
+.paperhtml td,.paperhtml th{border:1px solid #000;padding:3px 9px;text-align:left}
+.paperhtml .n{text-align:right}
+
+/* answer editor */
+.answer{flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 18px 6px}
+.prompt{font-weight:bold;margin-bottom:12px}
+.editor{flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid #9b9b9b}
+.bar{background:linear-gradient(#fafafa,#d9d9d9);padding:2px 2px 0;font:14px Arial,sans-serif;color:#333}
+.row{display:flex;flex-wrap:wrap;gap:2px;margin-bottom:2px}
+.grp{display:flex;border:1px solid #c4c4c4;border-radius:2px;background:linear-gradient(#fff,#e4e4e4);position:relative}
+.grp>button{background:none;border:1px solid transparent;min-width:36px;height:28px;padding:0 8px;color:#333}
+.grp>button:hover,.grp>button.on{background:#d5dbe3;border-color:#8c98a8}
+.grp .drop::after{content:"";display:inline-block;border:4px solid transparent;border-top-color:#333;margin:0 0 -2px 8px}
+.grp .para{width:122px;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.menu{position:absolute;top:30px;left:0;background:#fff;border:1px solid #999;box-shadow:0 4px 10px #0004;z-index:5;min-width:170px;padding:4px 0}
+.menu>button{display:block;width:100%;background:none;border:0;text-align:left;padding:5px 14px;color:#222}
+.menu>button:hover{background:#dbe7f4}
+.pick{display:grid;grid-template-columns:repeat(8,18px);gap:2px;padding:6px 12px}
+.pick button{width:18px;height:18px;border:1px solid #bbb;background:#fff;padding:0}
+.pick button.on{background:#a9c8ea;border-color:var(--blue)}
+.text{flex:1;min-height:0;overflow:auto;padding:8px 10px;outline:0;font:calc(14.5px*var(--z))/1.35 Arial,sans-serif}
+.text p,.doc p{margin:0 0 .7em}
+.text table,.doc table{border-collapse:collapse;margin:0 0 .8em;min-width:50%}
+.text td,.doc td{border:1px solid #888;padding:3px 7px;min-width:40px;height:24px;vertical-align:top}
+.words{border-top:1px solid #9b9b9b;background:linear-gradient(#f6f6f6,#e2e2e2);font-size:12.5px;color:#444;padding:4px 9px}
+
+/* floating windows */
+.win{position:fixed;background:var(--blue);display:flex;flex-direction:column;min-width:240px;min-height:160px;max-width:100vw;max-height:100vh;resize:both;overflow:hidden;box-shadow:0 2px 14px #0006;z-index:10}
+.whead{color:#fff;font:17px var(--ui);padding:5px 9px;display:flex;justify-content:space-between;align-items:center;cursor:move;user-select:none;border-bottom:1px solid #ffffff90;touch-action:none}
+.whead button,.wfoot button{background:none;border:0;color:#fff;padding:0 2px}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;padding:4px 14px 0}
+.tabs button{border:0;background:#c3c3c3;color:var(--blue);font:16px var(--ui);padding:2px 10px;border-radius:6px 0 0 0}
+.tabs button.on{background:#fff}
+.wbody{flex:1;min-height:0;overflow:auto;background:#fff;margin:0 13px;padding:14px}
+.win.bare .wbody{padding:0;margin:4px 8px 8px}
+.wbody img{display:block;height:auto;max-width:100%}
+.wbody .page{width:100%;border-bottom:8px solid #ccc}
+.wfoot{display:flex;justify-content:flex-end;padding:4px 20px 6px 0}
+.wfoot button{border:1px solid #fff;font:16px var(--ui);padding:1px 5px}
+.scratch{width:100%;height:100%;border:0;resize:none;padding:8px;font:15px/1.4 Arial,sans-serif;outline:0;display:block}
+.calc{background:#e8edf4;padding:8px;height:100%}
+.calc output{display:block;background:#fff;border:1px solid #777;text-align:right;font:20px Arial,sans-serif;padding:5px 8px;height:38px;overflow:hidden;margin-bottom:6px;position:relative}
+.calc output i{position:absolute;left:7px;font-size:12px}
+.keys{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.keys button{height:33px;border:1px solid #8b98a8;border-radius:3px;background:linear-gradient(#fff,#dfe5ec);font:14px Arial,sans-serif;padding:0}
+.keys button:active{background:#c8d4e2}
+.maths{border-collapse:collapse;font-size:13px;margin:10px 0 24px}
+.maths th,.maths td{border:1px solid #aaa;padding:3px 7px;text-align:right}
+.maths th{background:#eef3fa}
+.find{padding:12px;display:flex;gap:6px;background:#fff}
+.find input{flex:1;min-width:0;padding:4px 6px}
+
+/* dialogs */
+#modal:not(:empty){position:fixed;inset:0;background:#0005;display:grid;place-items:center;z-index:9999}
+.dialog{background:#fff;border:2px solid var(--blue);width:min(460px,92vw)}
+.dialog h2{margin:0;background:var(--blue);color:#fff;font:17px var(--ui);padding:7px 12px}
+.dialog p{padding:6px 18px;font-size:16px}
+.dialog div{padding:0 18px 16px;display:flex;gap:10px;justify-content:flex-end}
+.btn{background:var(--blue);color:#fff;border:1px solid var(--blue);padding:7px 18px}
+.btn.alt{background:#fff;color:var(--blue)}
+
+/* outside the exam */
+.plain{height:100%;overflow:auto;background:#f4f7fb}
+.sheet{max-width:860px;margin:0 auto;padding:34px 22px 60px}
+.sheet h1{font-size:27px;margin:0 0 6px}
+.sheet h2{font-size:19px;margin:34px 0 8px}
+.sheet a{color:#005c93}
+.muted{color:#4f5b68}
+.form{background:#fff;border:1px solid #c9d5e3;padding:20px;display:grid;gap:14px;margin-top:20px}
+.form label{display:grid;gap:4px;font-weight:bold}
+.form input,.form select{font-weight:normal;padding:8px;border:1px solid #8b98a8;background:#fff;width:100%}
+.form .btn{justify-self:start}
+.notice{background:#fff7d9;border:1px solid #e2c65c;padding:12px 16px;margin-top:20px}
+.notice .btn{margin:8px 8px 0 0}
+.list{width:100%;border-collapse:collapse;background:#fff}
+.list td,.list th{border:1px solid #c9d5e3;padding:7px 10px;text-align:left}
+.linkish{background:none;border:0;padding:0;color:#005c93;text-decoration:underline}
+.doc{background:#fff;border:1px solid #c9d5e3;padding:14px 18px;overflow-wrap:anywhere}
+.feedback{white-space:pre-wrap;font:15px/1.5 Arial,sans-serif}
+@media (max-width:640px){.head{font-size:15px}.head .status{font-size:13px}}
+@media print{body{overflow:visible}.plain{height:auto;overflow:visible}.btn{display:none}}

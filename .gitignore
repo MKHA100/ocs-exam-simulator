@@ -1,0 +1,9 @@
+# Exam papers belong to CIMA. They are downloaded to your machine and never committed.
+papers/
+downloads/
+*.pdf
+# Your own answers and feedback
+attempts/
+.venv/
+__pycache__/
+.DS_Store

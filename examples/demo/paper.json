@@ -1,0 +1,50 @@
+{
+ "id": "demo",
+ "title": "Demo paper (10 minutes)",
+ "company": "Brightwell Lamps, invented",
+ "preseen": [
+  {
+   "html": "<h2>Brightwell Lamps: pre-seen extract</h2><p>This company and its figures are invented for this demo. It is not an exam paper.</p><p>Brightwell Lamps makes desk lamps in one factory and sells them online. It has 40 employees. You are a Finance Officer and report to Priya Nolan, Finance Manager.</p><table><tr><th>Year ended 31 December 2025</th><th>B$000</th></tr><tr><td>Revenue</td><td class='n'>3,600</td></tr><tr><td>Cost of sales</td><td class='n'>2,160</td></tr><tr><td>Gross profit</td><td class='n'>1,440</td></tr></table>"
+  },
+  {
+   "html": "<h2>Budgeting at Brightwell Lamps</h2><p>The budget is prepared once a year by Priya Nolan, using last year's figures plus an allowance for inflation. Department managers see the budget after it is approved.</p>"
+  }
+ ],
+ "tasks": [
+  {
+   "minutes": 5,
+   "weights": [
+    60,
+    40
+   ],
+   "question": {
+    "html": "<p><b>You receive the following email:</b></p><div class=\"email\"><p><b>From:</b> Priya Nolan, Finance Manager<br><b>To:</b> Finance Officer<br><b>Subject:</b> March variances</p><p>The operations team wants to understand the direct material variances for March. Table 1 (attached) shows the figures.</p><p>Please prepare a briefing note which explains:</p><ul><li>What each variance in Table 1 means and one possible reason for it.</li></ul><p class=\"weight\">(sub-task (a) = 60%)</p><ul><li>Why the two variances might be linked.</li></ul><p class=\"weight\">(sub-task (b) = 40%)</p><p>Priya Nolan<br>Finance Manager<br>Brightwell Lamps</p></div><p><b>The attachment to the email can be found by clicking on the Reference Material button above.</b></p>"
+   },
+   "prompt": {
+    "html": "Write the briefing note requested by Priya Nolan in the box below."
+   },
+   "exhibits": [
+    {
+     "tab": "Table 1",
+     "html": "<p><b><u>Table 1: Direct material variances for March 2026</u></b></p><table><tr><th>Variance</th><th>B$</th><th></th></tr><tr><td>Material price</td><td class='n'>4,200</td><td>Adverse</td></tr><tr><td>Material usage</td><td class='n'>1,500</td><td>Favourable</td></tr></table><p><b>Note:</b> In March the factory changed to a supplier of thicker aluminium.</p>"
+    }
+   ]
+  },
+  {
+   "minutes": 5,
+   "weights": [
+    100
+   ],
+   "question": {
+    "html": "<p><b>You receive the following email:</b></p><div class=\"email\"><p><b>From:</b> Priya Nolan, Finance Manager<br><b>To:</b> Finance Officer<br><b>Subject:</b> Budget process</p><p>Some department managers have asked to take part in setting next year’s budget.</p><p>Please prepare a short report which explains:</p><ul><li>One benefit and one drawback for Brightwell Lamps of letting department managers take part in setting the budget.</li></ul><p class=\"weight\">(sub-task (a) = 100%)</p><p>Priya Nolan<br>Finance Manager<br>Brightwell Lamps</p></div>"
+   },
+   "prompt": {
+    "html": "Write the report requested by Priya Nolan in the box below."
+   },
+   "exhibits": []
+  }
+ ],
+ "review": {
+  "html": "<p><b>Task 1(a)</b> The price variance is adverse, so the aluminium bought in March cost B$4,200 more than standard for the quantity bought. A likely reason is that the new, thicker aluminium has a higher price. The usage variance is favourable, so the factory used less aluminium than standard for the lamps it made, worth B$1,500 at standard price. Thicker metal may bend or crack less often, which reduces scrap.</p><p><b>Task 1(b)</b> The change of supplier can explain both. Better material costs more to buy but wastes less. Together they are B$2,700 adverse, so on these figures the change did not pay for itself in March.</p><p><b>Task 2(a)</b> Benefit: managers know their own departments, so the budget should be more realistic than last year's figures plus inflation, and they are more likely to work towards targets they helped to set. Drawback: managers may add slack, for example by asking for more cost than they need, so that the target is easy to meet. Priya Nolan would need time to challenge the figures.</p>"
+ }
+}
